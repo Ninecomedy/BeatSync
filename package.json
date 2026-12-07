@@ -12,8 +12,8 @@
     "test:integration": "node scripts/emulators.mjs exec",
     "test:browser": "playwright test",
     "test:all": "node scripts/emulators.mjs exec \"node scripts/verify.mjs\"",
-    "format": "prettier --write src scripts tests index.html *.json *.js README.md docs public/assets/README.md",
-    "format:check": "prettier --check src scripts tests index.html *.json *.js README.md docs public/assets/README.md",
+    "format": "prettier --write src scripts tests index.html *.json *.js docs",
+    "format:check": "prettier --check src scripts tests index.html *.json *.js docs",
     "build:production": "node scripts/build-production.mjs"
   },
   "dependencies": {
