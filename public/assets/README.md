@@ -11,7 +11,7 @@ Source: team Figma file `o4oXXBt7nKo6jKhs5N0iRy`, retrieved 2026-11-19.
 | b1a56.png | Profile navigation and heading |
 | 88826.png | Live Chat send button 53:170 |
 | 9e74f.png | Record artwork 47:435; dynamic demo cover overlays original cover slot |
-| a48c1.png, b274f.png, b8500.png, f4f93.svg | Reserved original back/heart/settings/line assets; not rendered in first-round controls |
+| b8500.png | Settings gear and heading |
 
 No temporary Figma URLs are used at runtime. User avatars and demo cover are dynamic application content; artist cover images and sample user photos were not copied. Team should retain provenance/licensing records for its supplied image assets.
 

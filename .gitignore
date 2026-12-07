@@ -13,3 +13,17 @@ emulator-data/
 test-results/
 playwright-report/
 artifacts/
+
+# Local recordings, archives and generated caches
+*.mp3
+*.ogg
+*.wav
+*.mp4
+*.osz
+*.log
+.cache/
+.vite/
+coverage/
+__pycache__/
+*.pyc
+firebase-export-*/
